@@ -1,0 +1,1 @@
+Here's info on SVG templates.
