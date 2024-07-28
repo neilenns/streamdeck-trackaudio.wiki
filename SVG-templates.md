@@ -18,3 +18,22 @@ Using the above template with the following action configuration:
 Results in an action displayed like this:
 
 ![atis-letter-example](https://github.com/user-attachments/assets/d984edd4-0059-4857-8182-22e13b49ae2d)
+
+## ATIS letter variables
+
+The following variables are supported with the ATIS letter action:
+
+| Variable | Description |
+| - | - |
+| title | The title specified by the user. |
+| letter | The current ATIS letter, or undefined if no letter is available. |
+| callsign | The callsign for the ATIS station. |
+| state | The name for the action's current state. |
+| stateColor | The default color for the action's current state. |
+
+The state names and colors are:
+
+| State name | State color |
+| - | - |
+| current | black |
+| updated | #f60 |
