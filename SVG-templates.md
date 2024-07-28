@@ -25,15 +25,40 @@ The following variables are supported with the ATIS letter action:
 
 | Variable | Description |
 | - | - |
-| title | The title specified by the user. |
-| letter | The current ATIS letter, or undefined if no letter is available. |
 | callsign | The callsign for the ATIS station. |
+| letter | The current ATIS letter, or undefined if no letter is available. |
 | state | The name for the action's current state. |
 | stateColor | The default color for the action's current state. |
+| title | The title specified by the user. |
 
 The state names and colors are:
 
-| State name | State color |
+| stateName | stateColor |
 | - | - |
 | current | black |
 | updated | #f60 |
+
+## Hotline variables
+
+The following variables are supported with the hotline action:
+
+| Variable | Description |
+| - | - |
+| hotlineCallsign | The hotline callsign. |
+| hotlineFrequency | The frequency for the hotline callsign. |
+| primaryCallsign | The primary callsign. |
+| primaryFrequency | The frequency for the primary callsign. |
+| state | The name for the action's current state. |
+| stateColor | The default color for the action's current state. |
+| title | The title specified by the user. |
+
+The state names and colors are:
+
+| stateName | stateColor |
+| - | - |
+| neitherActive | black |
+| bothActive | #900 |
+| hotlineActive | #c60 |
+| listening | #009 |
+| receiving | #060 |
+| unavailable | black |
