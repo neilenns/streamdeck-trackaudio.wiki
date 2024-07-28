@@ -1,5 +1,3 @@
-# SVG templates <!-- omit from toc -->
-
 - [Introduction](#introduction)
 - [ATIS letter variables](#atis-letter-variables)
 - [Hotline variables](#hotline-variables)
