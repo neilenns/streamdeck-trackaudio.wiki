@@ -23,11 +23,11 @@ For example, the following SVG template renders an ATIS letter large with the ac
 
 Using the above template with the following action configuration:
 
-![image](https://github.com/user-attachments/assets/68e381fd-a292-41a7-b2a6-0eca67c5317e)
+![Settings for the ATIS letter action. Title is set to PDX, callsign is set to KPDX_ATIS, Current is set to the SVG file mentioned above, Updated is set to the SVG file mentioned above.](https://github.com/user-attachments/assets/68e381fd-a292-41a7-b2a6-0eca67c5317e)
 
 Results in an action displayed like this:
 
-![atis-letter-example](https://github.com/user-attachments/assets/d984edd4-0059-4857-8182-22e13b49ae2d)
+![StreamDeck Action displaying PDX centered at the top and the letter S in large font centered in the middle.](https://github.com/user-attachments/assets/4f377efc-7ece-4f6b-91d0-0e16055d765d)
 
 ## ATIS letter variables
 
