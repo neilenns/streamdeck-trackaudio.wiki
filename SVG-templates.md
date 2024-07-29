@@ -14,9 +14,9 @@ For example, the following SVG template renders an ATIS letter large with the ac
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" version="1.2" width="144" height="144">
   <rect width="144" height="144" fill="{{stateColor}}" />
-  <text x="72" y="36" font-family="Arial" font-weight="bold" font-size="22" text-anchor="middle"
+  <text x="72" y="36" font-family="Verdana" font-weight="bold" font-size="22" text-anchor="middle"
     fill="white">{{title}}</text>
-  <text x="72" y="92" fill="white" font-family="Arial" font-weight="bold" font-size="60" text-anchor="middle">{{#if
+  <text x="72" y="92" fill="white" font-family="Verdana" font-weight="bold" font-size="50" text-anchor="middle">{{#if
     letter}}{{letter}}{{else}}ATIS{{/if}}</text>
 </svg>
 ```
