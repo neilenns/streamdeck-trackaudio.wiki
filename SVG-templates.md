@@ -29,6 +29,8 @@ Results in an action displayed like this:
 
 ![StreamDeck Action displaying PDX centered at the top and the letter S in large font centered in the middle.](https://github.com/user-attachments/assets/4f377efc-7ece-4f6b-91d0-0e16055d765d)
 
+![StreamDeck Action displaying PDX centered at the top and the letter S in large font centered in the middle.](https://github.com/user-attachments/assets/c806111a-86ee-4ddb-a300-4969dcd11df0)
+
 ## ATIS letter variables
 
 The following variables are supported with the ATIS letter action:
