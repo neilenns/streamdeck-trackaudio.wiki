@@ -27,7 +27,7 @@ Using the above template with the following action configuration:
 
 Results in an action displayed like this:
 
-![StreamDeck Action displaying PDX centered at the top and the letter S in large font centered in the middle.](https://github.com/user-attachments/assets/4f377efc-7ece-4f6b-91d0-0e16055d765d)
+![StreamDeck Action displaying PDX centered at the top and the letter S in large font centered in the middle.](https://github.com/user-attachments/assets/04e64563-980c-4713-a80a-d5df3a4ed9de)
 
 ## ATIS letter variables
 
