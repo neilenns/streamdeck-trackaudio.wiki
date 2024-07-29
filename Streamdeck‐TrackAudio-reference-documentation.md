@@ -1,1 +1,1 @@
-* [SVG templates](#SVG templates)
+* [SVG templates](https://github.com/neilenns/streamdeck-trackaudio/wiki/SVG-templates)
