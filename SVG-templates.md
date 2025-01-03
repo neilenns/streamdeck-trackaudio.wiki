@@ -99,11 +99,13 @@ The following variables are supported with the station status action:
 | callsign             | The callsign for the station                                      |
 | frequency            | The frequency for the station, e.g. 121900000                     |
 | formattedFrequency   | The frequency for the station formatted for display, e.g. 121.900 |
+| isOutputMuted        | True if the station is muted                                      |
 | lastReceivedCallsign | The last received callsign                                        |
 | listenTo             | The value of the listen to setting                                |
 | state                | The name for the action's current state                           |
 | stateColor           | The default color for the action's current state                  |
 | title                | The title specified by the user                                   |
+| outputVolume         | The station's output volume, between 0 and 100 in whole numbers   |
 
 The state names and colors are:
 
@@ -111,6 +113,7 @@ The state names and colors are:
 | ------------ | ---------- |
 | activeComms  | #f60       |
 | listening    | #060       |
+| muted        | #a71d2a    |
 | notListening | black      |
 | unavailable  | black      |
 
